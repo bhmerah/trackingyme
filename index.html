@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Verifikasi - semutitam.com</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Verifikasi</h1>
+    <p>Geser potongan gambar hingga tepat ke tempatnya untuk melanjutkan ke <strong>semutitam.com</strong>.</p>
+
+    <div class="captcha">
+      <div class="canvas-wrap">
+        <canvas id="bgCanvas"></canvas>
+        <canvas id="pieceCanvas"></canvas>
+      </div>
+
+      <div class="controls">
+        <input id="slider" type="range" min="0" max="100" value="0">
+        <button id="reload">Muat ulang</button>
+      </div>
+
+      <div id="message" class="message"></div>
+
+      <a id="continueBtn" class="continue" href="https://semutitam.com" target="_blank" rel="noopener noreferrer">Lanjut ke semutitam.com</a>
+    </div>
+
+    <footer>
+      <small>Halaman verifikasi sederhana — Bahasa Indonesia</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

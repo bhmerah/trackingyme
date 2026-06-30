@@ -1,0 +1,14 @@
+# Node / general
+node_modules/
+.DS_Store
+*.log
+.vscode/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Build
+dist/
+build/
